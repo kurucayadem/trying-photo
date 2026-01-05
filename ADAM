@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Photo Blog</title>
+  <meta name="description" content="A simple photo blog — replace content and images in assets/ to customize." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">PhotoBlog</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Moments & Stories</h1>
+      <p>Photowalks, travel, and everyday light — a simple photo blog.</p>
+      <div class="announcement">I am gonna publish it</div>
+    </section>
+
+    <section>
+      <h2>Featured Photos</h2>
+      <div class="grid grid-3 preview-gallery">
+        <!-- Photo 1 -->
+        <a class="thumb" href="assets/images/photo1-large.jpg" data-title="Featured — Photo 1">
+          <img src="assets/images/photo1.jpg" alt="Featured Photo 1" loading="lazy">
+        </a>
+
+        <!-- Photo 2 -->
+        <a class="thumb" href="assets/images/photo2-large.jpg" data-title="Featured — Photo 2">
+          <img src="assets/images/photo2.jpg" alt="Featured Photo 2" loading="lazy">
+        </a>
+
+        <!-- Placeholder: duplicate or add more thumbnails as needed -->
+        <div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Recent Posts</h2>
+      <div class="posts-list">
+        <article class="post-card">
+          <a href="posts/sample-post.html">
+            <img src="assets/images/photo1.jpg" alt="" loading="lazy">
+            <h3>I am gonna publish it</h3>
+            <p class="meta">Jan 1, 2026 · Announcement</p>
+            <p class="excerpt">This is the initial post for the site — images included and ready to publish.</p>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Your Name · Built with simple HTML/CSS/JS</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal + app JS -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lb-close" class="lb-btn">✕</button>
+    <button id="lb-prev" class="lb-btn">‹</button>
+    <button id="lb-next" class="lb-btn">›</button>
+    <img id="lb-img" src="" alt="">
+    <div id="lb-caption" class="lb-caption"></div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
